@@ -1,0 +1,41 @@
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/_internal_testing.py:194:    cuda_version = knobs.nvidia.ptxas.version
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/compiler/compiler.py:464:        # TODO: n_regs, n_spills should be metadata generated when calling `ptxas`
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/knobs.py:199:        # Convert ptxas-blackwell to PTXAS_BLACKWELL, not PTXAS-BLACKWELL
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/knobs.py:491:    ptxas: env_nvidia_tool = env_nvidia_tool("ptxas")
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/knobs.py:492:    ptxas_blackwell: env_nvidia_tool = env_nvidia_tool("ptxas-blackwell")
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/knobs.py:494:    dump_nvptx: env_bool = env_bool("NVPTX_ENABLE_DUMP")
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/knobs.py:495:    disable_ptxas_opt: env_bool = env_bool("DISABLE_PTXAS_OPT")
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/knobs.py:496:    ptxas_options: env_opt_str = env_opt_str("PTXAS_OPTIONS")
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/knobs.py:498:    dump_ptxas_log: env_bool = env_bool("TRITON_DUMP_PTXAS_LOG")
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/include/cooperative_groups.h:184:// Multi grid group requires these functions to be templated to prevent ptxas from trying to use CG syscalls
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:34:def get_ptxas(arch: int) -> knobs.NvidiaTool:
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:35:    return knobs.nvidia.ptxas_blackwell if arch >= 100 else knobs.nvidia.ptxas
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:39:def get_ptxas_version(arch: int = 80):
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:42:        return mock_ver  # This is not really a version of ptxas, but it is good enough for testing
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:43:    version = subprocess.check_output([get_ptxas(arch).path, "--version"]).decode("utf-8")
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:74:        cuda_version = get_ptxas(arch).version
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:115:    ptx_options: Optional[str] = knobs.nvidia.ptxas_options
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:407:        triple = 'nvptx64-nvidia-cuda'
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:438:        triple = 'nvptx64-nvidia-cuda'
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:441:        flags = ["nvptx-mad-wide-opt"]
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:452:            # Remove the debug flag that prevents ptxas from optimizing the code
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:456:        if knobs.nvidia.dump_nvptx:
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:462:        ptxas = get_ptxas(self.target.arch).path
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:473:            elif knobs.nvidia.disable_ptxas_opt:
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:483:            # Disable ptxas optimizations if requested
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:484:            disable_opt = ['--opt-level', '0'] if knobs.nvidia.disable_ptxas_opt else []
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:486:            # Accept more ptxas options if provided
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:489:            ptxas_cmd = [
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:490:                ptxas, *debug_info, *fmad, '-v', *disable_opt, *ptx_extra_options, f'--gpu-name={arch}', fsrc.name,
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:494:                subprocess.run(ptxas_cmd, check=True, close_fds=False, stderr=flog)
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:495:                if knobs.nvidia.dump_ptxas_log:
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:512:                    error = '`ptxas` raised SIGSEGV'
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:514:                    error = f'`ptxas` failed with error code {e.returncode}'
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:517:                         f"`ptxas` stderr:\n{log}\n"
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:518:                         f'Repro command: {" ".join(ptxas_cmd)}\n')
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/compiler.py:552:        version = get_ptxas_version(self.target.arch)
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/include/driver_types.h:1711:    * user specified option "-Xptxas --dlcm=ca" set.
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/include/cuda.h:957:     * user specified option "-Xptxas --dlcm=ca" set .
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/include/cuda.h:8511: *   been compiled with user specified option "-Xptxas --dlcm=ca" set.
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/include/cuda.h:17438: *   been compiled with user specified option "-Xptxas --dlcm=ca" set .
+/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/include/cuda.h:18805: * \note In certain cases where cubins are created with no ABI (i.e., using \p ptxas \p --abi-compile \p no),

@@ -1,0 +1,6 @@
+os.TRITON_PTXAS_PATH= None
+os.TRITON_PTXAS_BLACKWELL_PATH= None
+resolved_ptxas.path= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/bin/ptxas-blackwell
+resolved_ptxas.version= 12.9
+default_embedded_ptxas= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/bin/ptxas
+default_embedded_ptxas_blackwell= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/bin/ptxas-blackwell

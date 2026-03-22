@@ -1,0 +1,9 @@
+nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4: EXISTS, sha=b5a15f1c66080b795ac441737017b9639160c477, private=False
+nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8: EXISTS, sha=70a594dc8c1001ca0f343cf103823eb7f71b601c, private=False
+nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16: EXISTS, sha=a4876a69ac0c644d241e3b426e42e8a59a667520, private=False
+nvidia/NVIDIA-Nemotron-3-Super-120B-A12B: NOT_FOUND_OR_UNREACHABLE -> RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69be9a12-1e614ecd17c0a71f153d98a1;a0f21321-e5f1-4624-a79b-b14cf5bf6157)
+
+Repository Not Found for url: https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.

@@ -1,0 +1,9 @@
+# ninja log v7
+1	8361	1774011196476609056	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fp4_gemm_cutlass_sm120/fp4_gemm_cutlass_sm120.cuda.o	c23b9032942c5685
+1	28890	1774011196477805718	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fp4_gemm_cutlass_sm120/fp4_gemm_cutlass_half_128_128_128.cuda.o	15480d9a7f2a46cf
+1	31292	1774011196477577333	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fp4_gemm_cutlass_sm120/fp4_gemm_cutlass___nv_bfloat16_128_128_128.cuda.o	e924f5307160522c
+1	32766	1774011196477933158	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fp4_gemm_cutlass_sm120/fp4_gemm_cutlass___nv_bfloat16_128_128_256.cuda.o	4ed76e5649ca9dac
+8362	38061	1774011204838215152	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fp4_gemm_cutlass_sm120/fp4_gemm_cutlass_half_128_128_256.cuda.o	e1317ee4b5af7593
+28891	63507	1774011225366739758	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fp4_gemm_cutlass_sm120/fp4_gemm_cutlass___nv_bfloat16_256_128_128.cuda.o	78189138ce2400d
+31292	63624	1774011227767750347	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fp4_gemm_cutlass_sm120/fp4_gemm_cutlass_half_256_128_128.cuda.o	3d6f136a5894994b
+63624	63687	1774011260099889008	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fp4_gemm_cutlass_sm120/fp4_gemm_cutlass_sm120.so	f5e409a5898f5ea9

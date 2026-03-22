@@ -1,0 +1,3 @@
+vllm.spec= ModuleSpec(name='vllm', loader=<_frozen_importlib_external.SourceFileLoader object at 0xe179e511ac90>, origin='/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/__init__.py', submodule_search_locations=['/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm'])
+vllm.version(metadata)= 0.17.2rc1.dev111+g7a6ebcbfc.cu130
+vllm.files_root= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages

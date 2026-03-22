@@ -1,0 +1,2 @@
+result=TIMEOUT_MANUAL_STOP
+note=After cache cleanup and full model load completion, no startup or explicit cutlass error line appeared before manual stop.

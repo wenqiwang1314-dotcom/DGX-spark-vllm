@@ -1,0 +1,5 @@
+# ninja log v7
+1	2491	1774006575805605850	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm/flashinfer_gemm_binding.cuda.o	b0ec4dc2f96f015c
+0	2553	1774006575803846488	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm/bmm_fp8.cuda.o	4f62249ab2c0a5aa
+1	11572	1774006575804846489	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm/group_gemm.cuda.o	94c7c7d872ea2d58
+11573	11620	1774006587376855193	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm/gemm.so	e4e575dd1b5edb42

@@ -1,0 +1,80 @@
+# command
+vllm serve sshleifer/tiny-gpt2 --host 127.0.0.1 --port 18031 --dtype bfloat16 --max-model-len 256 --max-num-seqs 1 --gpu-memory-utilization 0.20 --enforce-eager
+pid=3032388
+(APIServer pid=3032388) INFO 03-22 00:14:12 [utils.py:297] 
+(APIServer pid=3032388) INFO 03-22 00:14:12 [utils.py:297]        █     █     █▄   ▄█
+(APIServer pid=3032388) INFO 03-22 00:14:12 [utils.py:297]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.17.2rc1.dev111+g7a6ebcbfc
+(APIServer pid=3032388) INFO 03-22 00:14:12 [utils.py:297]   █▄█▀ █     █     █     █  model   sshleifer/tiny-gpt2
+(APIServer pid=3032388) INFO 03-22 00:14:12 [utils.py:297]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=3032388) INFO 03-22 00:14:12 [utils.py:297] 
+(APIServer pid=3032388) INFO 03-22 00:14:12 [utils.py:233] non-default args: {'model_tag': 'sshleifer/tiny-gpt2', 'host': '127.0.0.1', 'port': 18031, 'model': 'sshleifer/tiny-gpt2', 'dtype': 'bfloat16', 'max_model_len': 256, 'enforce_eager': True, 'gpu_memory_utilization': 0.2, 'max_num_seqs': 1}
+(APIServer pid=3032388) Traceback (most recent call last):
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/transformers/utils/hub.py", line 479, in cached_files
+(APIServer pid=3032388)     hf_hub_download(
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+(APIServer pid=3032388)     return fn(*args, **kwargs)
+(APIServer pid=3032388)            ^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+(APIServer pid=3032388)     return _hf_hub_download_to_cache_dir(
+(APIServer pid=3032388)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1131, in _hf_hub_download_to_cache_dir
+(APIServer pid=3032388)     os.makedirs(os.path.dirname(blob_path), exist_ok=True)
+(APIServer pid=3032388)   File "<frozen os>", line 215, in makedirs
+(APIServer pid=3032388)   File "<frozen os>", line 225, in makedirs
+(APIServer pid=3032388) PermissionError: [Errno 13] Permission denied: '/home/lucas/.cache/huggingface/hub/models--sshleifer--tiny-gpt2'
+(APIServer pid=3032388) 
+(APIServer pid=3032388) The above exception was the direct cause of the following exception:
+(APIServer pid=3032388) 
+(APIServer pid=3032388) Traceback (most recent call last):
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/bin/vllm", line 6, in <module>
+(APIServer pid=3032388)     sys.exit(main())
+(APIServer pid=3032388)              ^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/entrypoints/cli/main.py", line 75, in main
+(APIServer pid=3032388)     args.dispatch_function(args)
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/entrypoints/cli/serve.py", line 118, in cmd
+(APIServer pid=3032388)     uvloop.run(run_server(args))
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/uvloop/__init__.py", line 96, in run
+(APIServer pid=3032388)     return __asyncio.run(
+(APIServer pid=3032388)            ^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+(APIServer pid=3032388)     return runner.run(main)
+(APIServer pid=3032388)            ^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+(APIServer pid=3032388)     return self._loop.run_until_complete(task)
+(APIServer pid=3032388)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=3032388)     return await main
+(APIServer pid=3032388)            ^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/entrypoints/openai/api_server.py", line 675, in run_server
+(APIServer pid=3032388)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/entrypoints/openai/api_server.py", line 689, in run_server_worker
+(APIServer pid=3032388)     async with build_async_engine_client(
+(APIServer pid=3032388)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=3032388)     return await anext(self.gen)
+(APIServer pid=3032388)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/entrypoints/openai/api_server.py", line 104, in build_async_engine_client
+(APIServer pid=3032388)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=3032388)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=3032388)     return await anext(self.gen)
+(APIServer pid=3032388)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/entrypoints/openai/api_server.py", line 130, in build_async_engine_client_from_engine_args
+(APIServer pid=3032388)     vllm_config = engine_args.create_engine_config(usage_context=usage_context)
+(APIServer pid=3032388)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/engine/arg_utils.py", line 1513, in create_engine_config
+(APIServer pid=3032388)     maybe_override_with_speculators(
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/vllm/vllm/transformers_utils/config.py", line 572, in maybe_override_with_speculators
+(APIServer pid=3032388)     config_dict, _ = PretrainedConfig.get_config_dict(
+(APIServer pid=3032388)                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/transformers/configuration_utils.py", line 662, in get_config_dict
+(APIServer pid=3032388)     config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+(APIServer pid=3032388)                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/transformers/configuration_utils.py", line 721, in _get_config_dict
+(APIServer pid=3032388)     resolved_config_file = cached_file(
+(APIServer pid=3032388)                            ^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/transformers/utils/hub.py", line 322, in cached_file
+(APIServer pid=3032388)     file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+(APIServer pid=3032388)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=3032388)   File "/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/transformers/utils/hub.py", line 524, in cached_files
+(APIServer pid=3032388)     raise OSError(
+(APIServer pid=3032388) OSError: PermissionError at /home/lucas/.cache/huggingface/hub/models--sshleifer--tiny-gpt2 when downloading sshleifer/tiny-gpt2. Check cache directory permissions. Common causes: 1) another user is downloading the same model (please wait); 2) a previous download was canceled and the lock file needs manual removal.

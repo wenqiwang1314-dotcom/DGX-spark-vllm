@@ -1,0 +1,4 @@
+# command
+find hf-cache/hub -maxdepth 2 -type d -name 'models--*' | sed 's#.*/models--##' | sed 's#--#/#g' | sort
+nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4
+nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4

@@ -1,0 +1,19 @@
+# command
+python module snapshot
+python_exe= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/bin/python
+torch.version= 2.10.0+cu130
+torch.file= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/torch/__init__.py
+triton.version= 3.6.0
+triton.file= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/__init__.py
+vllm.version= <no __version__>
+vllm.file= None
+flashinfer.version= 0.6.6
+flashinfer.file= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/flashinfer/__init__.py
+tensorrt_llm.import_error= ModuleNotFoundError("No module named 'tensorrt_llm'")
+torch.version.cuda= 13.0
+torch.cuda.is_available= True
+gpu.name= NVIDIA GB10
+gpu.major.minor= 12.1
+gpu.total_memory_gib= 121.69
+env.CUDA_HOME= /usr/local/cuda-13.0
+env.TRITON_PTXAS_PATH= /usr/local/cuda-13.0/bin/ptxas

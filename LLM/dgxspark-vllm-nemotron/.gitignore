@@ -1,0 +1,21 @@
+# Python env / cache
+.venv/
+__pycache__/
+*.pyc
+
+# Model / HF cache (do not upload model files)
+hf-cache/
+**/*.safetensors
+**/*.gguf
+**/*.incomplete
+
+# Runtime logs and pids
+*.log
+*.pid
+
+# Local source build tree (very large, keep out of this backup repo)
+vllm/
+
+# Keep uploaded build artifacts
+!artifacts/
+!artifacts/**

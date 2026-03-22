@@ -1,0 +1,7 @@
+# command
+source .venv/bin/activate && source env.sh && env | sort | rg -n 'CUDA_HOME|TRITON_PTXAS_PATH|LD_LIBRARY_PATH|PATH|VLLM|HF_'
+8:CUDA_HOME=/usr/local/cuda-13.0
+19:LD_LIBRARY_PATH=/usr/local/cuda-13.0/lib64:
+33:PATH=/home/lucas/.opencode/bin:/usr/local/cuda-13.0/bin:/home/lucas/LLM/dgxspark-vllm-nemotron/.venv/bin:/home/lucas/.local/bin:/usr/local/cuda/bin:/opt/bin/:/home/lucas/.codex/tmp/arg0/codex-arg0pp7JSW:/home/lucas/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/lucas/.local/bin:/home/lucas/.opencode/bin:/home/lucas/.nvm/versions/node/v22.22.1/bin:/usr/local/cuda/bin:/opt/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/lucas/.vscode-server/extensions/openai.chatgpt-26.318.11754-linux-arm64/bin/linux-aarch64
+42:TRITON_PTXAS_PATH=/usr/local/cuda-13.0/bin/ptxas
+46:VLLM_TARGET_DEVICE=cuda

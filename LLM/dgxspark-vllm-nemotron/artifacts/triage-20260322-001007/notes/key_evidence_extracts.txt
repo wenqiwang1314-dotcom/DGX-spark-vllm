@@ -1,0 +1,57 @@
+## baseline_existing_log
+14:TRITON_PTXAS_PATH: /usr/local/cuda-13.0/bin/ptxas
+41:(EngineCore pid=2987074)     Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+51:(EngineCore pid=2987074) INFO 03-21 23:52:52 [nvfp4.py:257] Using 'FLASHINFER_CUTLASS' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN'].
+77:(EngineCore pid=2987074) INFO 03-21 23:59:22 [gpu_model_runner.py:4601] Model loading took 69.54 GiB memory and 383.102713 seconds
+81:(EngineCore pid=2987074) 2026-03-21 23:59:33,152 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+82:(EngineCore pid=2987074) 2026-03-21 23:59:35,696 - WARNING - autotuner.py:503 - flashinfer.jit: [Autotuner]: Skipping tactic <flashinfer.fused_moe.core.get_cutlass_fused_moe_module.<locals>.MoERunner object at 0xe90a2df73c20> 14, due to failure while profiling: [TensorRT-LLM][ERROR] Assertion failed: Failed to initialize cutlass TMA WS grouped gemm. Error: Error Internal (/home/lucas/.cache/flashinfer/0.6.6/121a/generated/cutlass_instantiations/120/gemm_grouped/120/cutlass_kernel_file_gemm_grouped_sm120_M128_BS_group2.generated.cu:60)
+84:(EngineCore pid=2987074) 2       0xe90a0d982594 /home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fused_moe_120/fused_moe_120.so(+0x832594) [0xe90a0d982594]
+93:(EngineCore pid=2987074) 11      0xe90a0d7f8578 /home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fused_moe_120/fused_moe_120.so(+0x6a8578) [0xe90a0d7f8578]
+94:(EngineCore pid=2987074) 12      0xe90a0d82739c /home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fused_moe_120/fused_moe_120.so(+0x6d739c) [0xe90a0d82739c]
+186:(EngineCore pid=2987074) 2026-03-21 23:59:35,698 - WARNING - autotuner.py:503 - flashinfer.jit: [Autotuner]: Skipping tactic <flashinfer.fused_moe.core.get_cutlass_fused_moe_module.<locals>.MoERunner object at 0xe90a2df73c20> 15, due to failure while profiling: [TensorRT-LLM][ERROR] Assertion failed: Failed to initialize cutlass TMA WS grouped gemm. Error: Error Internal (/home/lucas/.cache/flashinfer/0.6.6/121a/generated/cutlass_instantiations/120/gemm_grouped/120/cutlass_kernel_file_gemm_grouped_sm120_M256_BS_group0.generated.cu:60)
+188:(EngineCore pid=2987074) 2       0xe90a0d9a52dc /home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fused_moe_120/fused_moe_120.so(+0x8552dc) [0xe90a0d9a52dc]
+197:(EngineCore pid=2987074) 11      0xe90a0d7f8578 /home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fused_moe_120/fused_moe_120.so(+0x6a8578) [0xe90a0d7f8578]
+198:(EngineCore pid=2987074) 12      0xe90a0d82739c /home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/fused_moe_120/fused_moe_120.so(+0x6d739c) [0xe90a0d82739c]
+290:(EngineCore pid=2987074) 2026-03-21 23:59:39,141 - INFO - autotuner.py:268 - flashinfer.jit: [Autotuner]: Autotuning process ends
+
+## ptxas_probe
+env_TRITON_PTXAS_PATH= see os env
+os.TRITON_PTXAS_PATH= /usr/local/cuda-13.0/bin/ptxas
+os.TRITON_PTXAS_BLACKWELL_PATH= None
+resolved_ptxas.path= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/bin/ptxas-blackwell
+resolved_ptxas.version= 12.9
+get_ptxas_version_raw= ptxas-blackwell: NVIDIA (R) Ptx optimizing assembler | Copyright (c) 2005-2025 NVIDIA Corporation | Built on Tue_May_27_02:20:53_PDT_2025 | Cuda compilation tools, release 12.9, V12.9.86 | Build cuda_12.9.r12.9/compiler.36037853_0
+default_embedded_ptxas= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/bin/ptxas
+default_embedded_ptxas_blackwell= /home/lucas/LLM/dgxspark-vllm-nemotron/.venv/lib/python3.12/site-packages/triton/backends/nvidia/bin/ptxas-blackwell
+os.TRITON_PTXAS_BLACKWELL_PATH= /usr/local/cuda-13.0/bin/ptxas
+resolved_ptxas.path= /usr/local/cuda-13.0/bin/ptxas
+resolved_ptxas.version= 13.0
+get_ptxas_version_raw= ptxas: NVIDIA (R) Ptx optimizing assembler | Copyright (c) 2005-2025 NVIDIA Corporation | Built on Wed_Aug_20_01:53:56_PM_PDT_2025 | Cuda compilation tools, release 13.0, V13.0.88 | Build cuda_13.0.r13.0/compiler.36424714_0
+
+## run_ptxas_blackwell_override
+39:(EngineCore pid=3040816) INFO 03-22 00:17:52 [nvfp4.py:257] Using 'FLASHINFER_CUTLASS' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN'].
+65:(EngineCore pid=3040816) INFO 03-22 00:24:37 [gpu_model_runner.py:4601] Model loading took 69.54 GiB memory and 398.697481 seconds
+69:(EngineCore pid=3040816) 2026-03-22 00:24:46,812 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+70:(EngineCore pid=3040816) 2026-03-22 00:24:48,753 - WARNING - autotuner.py:503 - flashinfer.jit: [Autotuner]: Skipping tactic <flashinfer.fused_moe.core.get_cutlass_fused_moe_module.<locals>.MoERunner object at 0xe11f99275460> 14, due to failure while profiling: [TensorRT-LLM][ERROR] Assertion failed: Failed to initialize cutlass TMA WS grouped gemm. Error: Error Internal (/home/lucas/.cache/flashinfer/0.6.6/121a/generated/cutlass_instantiations/120/gemm_grouped/120/cutlass_kernel_file_gemm_grouped_sm120_M128_BS_group2.generated.cu:60)
+174:(EngineCore pid=3040816) 2026-03-22 00:24:48,755 - WARNING - autotuner.py:503 - flashinfer.jit: [Autotuner]: Skipping tactic <flashinfer.fused_moe.core.get_cutlass_fused_moe_module.<locals>.MoERunner object at 0xe11f99275460> 15, due to failure while profiling: [TensorRT-LLM][ERROR] Assertion failed: Failed to initialize cutlass TMA WS grouped gemm. Error: Error Internal (/home/lucas/.cache/flashinfer/0.6.6/121a/generated/cutlass_instantiations/120/gemm_grouped/120/cutlass_kernel_file_gemm_grouped_sm120_M256_BS_group0.generated.cu:60)
+
+## run_cutlass_fallback
+10:(APIServer pid=3057074) INFO 03-22 00:25:19 [utils.py:233] non-default args: {'model_tag': 'nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4', 'enable_auto_tool_choice': True, 'tool_call_parser': 'openai', 'host': '127.0.0.1', 'port': 18044, 'model': 'nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4', 'trust_remote_code': True, 'max_model_len': 32768, 'enforce_eager': True, 'served_model_name': ['nvidia/nemotron-3-super'], 'reasoning_parser': 'super_v3', 'reasoning_parser_plugin': '/home/lucas/LLM/dgxspark-vllm-nemotron/super_v3_reasoning_parser.py', 'gpu_memory_utilization': 0.88, 'kv_cache_dtype': 'fp8', 'enable_prefix_caching': True, 'max_num_batched_tokens': 4096, 'max_num_seqs': 1, 'enable_chunked_prefill': True, 'enable_flashinfer_autotune': False, 'moe_backend': 'cutlass'}
+38:(EngineCore pid=3057336) INFO 03-22 00:25:27 [nvfp4_utils.py:85] Using NvFp4LinearBackend.VLLM_CUTLASS for NVFP4 GEMM
+39:(EngineCore pid=3057336) INFO 03-22 00:25:27 [nvfp4.py:190] Using 'VLLM_CUTLASS' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN'].
+65:(EngineCore pid=3057336) INFO 03-22 00:32:16 [gpu_model_runner.py:4601] Model loading took 69.54 GiB memory and 409.055988 seconds
+83:(APIServer pid=3057074) INFO 03-22 00:32:36 [api_server.py:599] Starting vLLM server on http://127.0.0.1:18044
+93:(APIServer pid=3057074) INFO 03-22 00:32:36 [launcher.py:46] Route: /health, Methods: GET
+
+## run_cacheclean_retest
+39:(EngineCore pid=3075095) INFO 03-22 00:33:34 [nvfp4.py:257] Using 'FLASHINFER_CUTLASS' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN'].
+65:(EngineCore pid=3075095) INFO 03-22 00:40:31 [gpu_model_runner.py:4601] Model loading took 69.54 GiB memory and 411.104591 seconds
+
+## smoke_local_tiny_llama
+11:(APIServer pid=3035421) INFO 03-22 00:15:33 [model.py:533] Resolved architecture: LlamaForCausalLM
+22:(EngineCore pid=3035727)     Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+37:(EngineCore pid=3035727) INFO 03-22 00:15:37 [gpu_model_runner.py:4601] Model loading took 0.06 GiB memory and 0.486022 seconds
+41:(EngineCore pid=3035727) 2026-03-22 00:15:39,686 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+42:(EngineCore pid=3035727) 2026-03-22 00:15:39,750 - INFO - autotuner.py:268 - flashinfer.jit: [Autotuner]: Autotuning process ends
+54:(APIServer pid=3035421) INFO 03-22 00:15:41 [api_server.py:599] Starting vLLM server on http://127.0.0.1:18033
+84:(APIServer pid=3035421) INFO:     Application startup complete.

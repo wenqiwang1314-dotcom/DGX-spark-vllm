@@ -1,0 +1,22 @@
+# ninja log v7
+1	24592	1774006465910355507	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_e4m3_bf16_majortrue_sm120.cuda.o	e3c1574da3b3c037
+0	24595	1774006465910116099	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_e4m3_f16_majorfalse_sm120.cuda.o	fdcf2880c8b49e4e
+1	25569	1774006465910464979	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_e4m3_bf16_majorfalse_sm120.cuda.o	772e3aff04ad3eba
+0	26290	1774006465908734417	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_e4m3_f16_majortrue_sm120.cuda.o	822e567c8972e68d
+25569	49308	1774006491477765548	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_e5m2_bf16_majortrue_sm120.cuda.o	4d89a874b14abeff
+24595	49319	1774006490504378310	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_e5m2_f16_majorfalse_sm120.cuda.o	2512099cd216ed12
+24593	51444	1774006490502031523	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_e5m2_f16_majortrue_sm120.cuda.o	a951298f64994ff1
+26290	52089	1774006492198766379	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_e5m2_bf16_majorfalse_sm120.cuda.o	739417de103beb51
+49308	74737	1774006515216791598	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_e4m3_f16_majortrue_sm120.cuda.o	64a31e04ec1647d4
+49319	74740	1774006515227791610	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_e4m3_f16_majorfalse_sm120.cuda.o	39ca24c16bf5acfd
+51444	76919	1774006517352793812	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_e4m3_bf16_majortrue_sm120.cuda.o	70ddb89b0e57642c
+52089	78312	1774006517997794477	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_e4m3_bf16_majorfalse_sm120.cuda.o	8b02dea5ae996a14
+74741	101254	1774006540649816604	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_e5m2_f16_majorfalse_sm120.cuda.o	39e6a771164d36be
+74737	101868	1774006540645816600	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_e5m2_f16_majortrue_sm120.cuda.o	f3d2aa05cf984b5c
+76919	102114	1774006542827818611	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_e5m2_bf16_majortrue_sm120.cuda.o	390274d22b4cc502
+78312	103267	1774006544220819883	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_e5m2_bf16_majorfalse_sm120.cuda.o	63bd496e7518724
+102114	104322	1774006568022840326	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_sm120_binding.cuda.o	710554874f2e387b
+103267	105752	1774006569175841255	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_sm120_binding.cuda.o	65f389229a6b5e4e
+101254	108687	1774006567162839629	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_groupwise_sm120.cuda.o	b4aa8789180220a8
+101868	109764	1774006567776840127	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/group_gemm_fp8_groupwise_sm120.cuda.o	7771a4bc3ff3d317
+109764	109854	1774006575672846386	/home/lucas/.cache/flashinfer/0.6.6/121a/cached_ops/gemm_sm120/gemm_sm120.so	d1e326c2cb74b333

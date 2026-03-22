@@ -1,0 +1,42 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "enabled_providers": ["vllm-local"],
+  "share": "disabled",
+  "default_agent": "chat-local",
+  "agent": {
+    "chat-local": {
+      "mode": "primary",
+      "model": "vllm-local/nemotron-120b-nvfp4",
+      "prompt": "You are a concise assistant. Answer directly with minimal words.",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "bash": false,
+        "webfetch": false
+      }
+    }
+  },
+  "provider": {
+    "vllm-local": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "vLLM (local Nemotron)",
+      "options": {
+        "baseURL": "http://127.0.0.1:18003/v1",
+        "apiKey": "sk-local"
+      },
+      "models": {
+        "nemotron-120b-nvfp4": {
+          "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+          "name": "Nemotron 120B NVFP4 (local)",
+          "tool_call": false,
+          "limit": {
+            "context": 8192,
+            "output": 1024
+          }
+        }
+      }
+    }
+  },
+  "model": "vllm-local/nemotron-120b-nvfp4",
+  "small_model": "vllm-local/nemotron-120b-nvfp4"
+}

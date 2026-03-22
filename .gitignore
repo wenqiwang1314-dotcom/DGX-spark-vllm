@@ -2,19 +2,63 @@
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+**/.venv/
+**/venv/
+**/__pycache__/
 
 # Model / HF cache (do not upload model files)
 hf-cache/
+**/hf-cache/
+**/.cache/huggingface/
+**/huggingface/hub/
+**/models/
 **/*.safetensors
 **/*.gguf
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.onnx
+**/*.engine
+**/*.trt
+**/*.nvfp4
 **/*.incomplete
 
 # Runtime logs and pids
 *.log
 *.pid
+**/*.log
+**/*.pid
 
 # Local source build tree (very large, keep out of this backup repo)
 vllm/
+
+# Dependency/build outputs
+**/node_modules/
+**/build/
+**/dist/
+**/cmake-build*/
+**/.pytest_cache/
+
+# Nested repositories
+**/.git/
+
+# Local runtime/private files in ai bridge project
+ai/claude-code-local-bridge/.env
+ai/claude-code-local-bridge/logs/
+ai/claude-code-local-bridge/.claude-local-config/backups/
+ai/claude-code-local-bridge/.claude-local-config/history.jsonl
+ai/claude-code-local-bridge/.claude-local-config/cache/
+
+# DGX Nemotron: skip heavyweight build outputs (non-source)
+LLM/dgxspark-vllm-nemotron/.venv/
+LLM/dgxspark-vllm-nemotron/hf-cache/
+LLM/dgxspark-vllm-nemotron/vllm/build*/
+LLM/dgxspark-vllm-nemotron/vllm/**/*.so
+LLM/dgxspark-vllm-nemotron/vllm/**/*.o
+LLM/dgxspark-vllm-nemotron/vllm/**/*.a
+LLM/dgxspark-vllm-nemotron/artifacts/vllm-cu130-sm121/
 
 # Keep uploaded build artifacts
 !artifacts/

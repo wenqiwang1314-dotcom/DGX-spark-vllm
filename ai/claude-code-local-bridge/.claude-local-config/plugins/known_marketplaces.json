@@ -1,0 +1,10 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/home/lucas/ai/claude-code-local-bridge/.claude-local-config/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-03-22T13:08:50.732Z"
+  }
+}
