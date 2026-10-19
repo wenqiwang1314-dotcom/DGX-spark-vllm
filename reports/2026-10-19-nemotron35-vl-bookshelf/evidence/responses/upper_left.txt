@@ -1,0 +1,56 @@
+{
+  "scene": "书架上摆放的多本英文书籍书脊特写",
+  "shelves": [
+    {
+      "position": "single",
+      "books": [
+        {
+          "title": "Dodge",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "A Nation Without Prisons",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "DETENTION: minimum standards of treatment",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "The Care of Long-term Prisoners",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "PRISON SEXUAL VIOLENCE",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "Fear or Favour",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "Situational Prison Control",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "Prisoners As Citizens",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "Brown & Wilkie [Eds]",
+          "complete": true,
+          "confidence": "high"
+        }
+      ]
+    }
+  ],
+  "limitations": "部分书脊文字因遮挡、模糊或角度原因无法辨认，未列出。"
+}

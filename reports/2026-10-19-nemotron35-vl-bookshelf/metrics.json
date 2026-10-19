@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-19",
+  "hardware": "NVIDIA DGX Spark GB10",
+  "model": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+  "revision": "579ffa0b659bc681b89e649fa7c2d5089399602e",
+  "draft_revision": "7c7221aeb4cb3139307aa457f7dce11a8fb6ceb2",
+  "vllm_commit": "3f1bcfd82bb2e93fcd364fc7a5491718453a77e2",
+  "speculation": "LiLiCorr / dflash, 7 tokens",
+  "max_model_len": 131072,
+  "max_num_seqs": 1,
+  "temperature": 0,
+  "enable_thinking": false,
+  "input_size": [
+    1824,
+    1368
+  ],
+  "reference_denominator": 28,
+  "initial_reference_count": 30,
+  "excluded_references": 2,
+  "full_image": {
+    "span_hit": 21,
+    "exact_field": 20
+  },
+  "four_crop_union": {
+    "span_hit": 27,
+    "exact_field": 21
+  },
+  "answerable_questions": {
+    "correct": 4,
+    "partial": 2,
+    "incorrect": 1
+  },
+  "unavailable_information": {
+    "semantic_abstentions": 3,
+    "questions": 3
+  },
+  "full_ocr_s": 20.257165825925767,
+  "four_crops_total_s": 43.063462377525866,
+  "six_requests_total_s": 74.57611467968673,
+  "startup_s": 525.8588330615312,
+  "limitations": [
+    "One compressed photo, one run per condition.",
+    "Selected-span coverage is not full-image OCR accuracy.",
+    "Crop union combines four requests, compared with one full-image request.",
+    "Exact-field matching is against selected visible reference text, not complete bibliographic records.",
+    "No original-resolution, BF16, thinking-enabled or repeated-run comparison."
+  ]
+}

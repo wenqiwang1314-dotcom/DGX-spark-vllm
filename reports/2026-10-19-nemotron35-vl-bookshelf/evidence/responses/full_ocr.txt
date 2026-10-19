@@ -1,0 +1,53 @@
+{
+  "scene": "图书馆书架上的书籍",
+  "shelves": [
+    {
+      "position": "upper",
+      "books": [
+        {"title": "Dodge", "complete": true, "confidence": "high"},
+        {"title": "A Nation Without Prisons", "complete": true, "confidence": "high"},
+        {"title": "DETENTION", "complete": true, "confidence": "high"},
+        {"title": "The Care of Long-term Prisoners", "complete": true, "confidence": "high"},
+        {"title": "LOCKWOOD PRISON SEXUAL VIOLENCE", "complete": true, "confidence": "high"},
+        {"title": "Fear of Favour", "complete": true, "confidence": "high"},
+        {"title": "Situational Prison Control", "complete": true, "confidence": "high"},
+        {"title": "Prisoners As Citizens", "complete": true, "confidence": "high"},
+        {"title": "SIX AGAINST THE R", "complete": false, "confidence": "medium"},
+        {"title": "IMPRISONING RESISTANCE", "complete": true, "confidence": "high"},
+        {"title": "VIOLENCE PRISONS IN AMERICA", "complete": true, "confidence": "high"},
+        {"title": "Easy Time", "complete": true, "confidence": "high"},
+        {"title": "PRISONERS RIGHTS HANDBOOK", "complete": true, "confidence": "high"},
+        {"title": "Drug Experiments on Prisoners", "complete": true, "confidence": "high"},
+        {"title": "THE NORTH CAROLINA GANG", "complete": true, "confidence": "high"},
+        {"title": "BUSINESS BEHIND BARS", "complete": true, "confidence": "high"},
+        {"title": "Medical Care of Prisoners and Detainees", "complete": true, "confidence": "high"}
+      ],
+      "limitations": "部分书脊文字模糊或被遮挡，无法完全辨认"
+    },
+    {
+      "position": "lower",
+      "books": [
+        {"title": "CORRECTION OF A CORRECTIONAL PSYCHOLOGIST IN TREATMENT OF THE CRIMINAL OFFENDER", "complete": true, "confidence": "high"},
+        {"title": "TREATING THE CRIMINAL OFFENDER", "complete": true, "confidence": "high"},
+        {"title": "Saskatope/Haberfeld Prison Education", "complete": true, "confidence": "high"},
+        {"title": "HEALTH PROBLEMS IN THE PRISON SETTING", "complete": true, "confidence": "high"},
+        {"title": "New Directions in the Rehabilitation of Criminal Offenders", "complete": true, "confidence": "high"},
+        {"title": "The Treatment and Rehabilitation of Offenders", "complete": true, "confidence": "high"},
+        {"title": "THE TREATMENT OF PRISONERS", "complete": true, "confidence": "high"},
+        {"title": "Transitions to Better Lives", "complete": true, "confidence": "high"},
+        {"title": "Working With Offenders", "complete": true, "confidence": "high"},
+        {"title": "Captive Audience", "complete": true, "confidence": "high"},
+        {"title": "EDUCATION WITHIN PRISON WALLS", "complete": true, "confidence": "high"},
+        {"title": "IN CORRECTIONS", "complete": true, "confidence": "high"},
+        {"title": "Criminal Conduct & Substance Abuse Treatment for Women in Correctional Settings", "complete": true, "confidence": "high"},
+        {"title": "ABOLITIONISM TOWARDS A NON-REPRESSIVE APPROACH", "complete": true, "confidence": "high"},
+        {"title": "PENAL REFORM", "complete": true, "confidence": "high"},
+        {"title": "Suggestions for the Repression of Crime", "complete": true, "confidence": "high"},
+        {"title": "DOING LESS TIME", "complete": true, "confidence": "high"},
+        {"title": "PRISON REFORM", "complete": true, "confidence": "high"},
+        {"title": "STATE OF PRISONS AND CHILD-SAVING INSTITUTIONS", "complete": true, "confidence": "high"}
+      ],
+      "limitations": "部分书脊文字模糊或被遮挡，无法完全辨认"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source": "current user attachment",
+  "file": "assets/input-original.jpg",
+  "mime": "image/jpeg",
+  "size": [
+    1824,
+    1368
+  ],
+  "bytes": 575496,
+  "sha256": "a94a558892964144a3c3ae7129a0fa2ad14fc2e3c3b7a6e8194003f718b38e8c",
+  "original_upload_dimensions_reported": [
+    5712,
+    4284
+  ],
+  "tested_dimensions": [
+    1824,
+    1368
+  ]
+}

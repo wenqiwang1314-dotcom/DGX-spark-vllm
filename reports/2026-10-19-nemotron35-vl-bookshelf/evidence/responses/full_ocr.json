@@ -1,0 +1,32 @@
+{
+  "object": "chat.completion",
+  "model": "nemotron-3.5-super-vl",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"scene\": \"图书馆书架上的书籍\",\n  \"shelves\": [\n    {\n      \"position\": \"upper\",\n      \"books\": [\n        {\"title\": \"Dodge\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"A Nation Without Prisons\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"DETENTION\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"The Care of Long-term Prisoners\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"LOCKWOOD PRISON SEXUAL VIOLENCE\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Fear of Favour\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Situational Prison Control\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Prisoners As Citizens\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"SIX AGAINST THE R\", \"complete\": false, \"confidence\": \"medium\"},\n        {\"title\": \"IMPRISONING RESISTANCE\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"VIOLENCE PRISONS IN AMERICA\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Easy Time\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"PRISONERS RIGHTS HANDBOOK\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Drug Experiments on Prisoners\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"THE NORTH CAROLINA GANG\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"BUSINESS BEHIND BARS\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Medical Care of Prisoners and Detainees\", \"complete\": true, \"confidence\": \"high\"}\n      ],\n      \"limitations\": \"部分书脊文字模糊或被遮挡，无法完全辨认\"\n    },\n    {\n      \"position\": \"lower\",\n      \"books\": [\n        {\"title\": \"CORRECTION OF A CORRECTIONAL PSYCHOLOGIST IN TREATMENT OF THE CRIMINAL OFFENDER\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"TREATING THE CRIMINAL OFFENDER\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Saskatope/Haberfeld Prison Education\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"HEALTH PROBLEMS IN THE PRISON SETTING\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"New Directions in the Rehabilitation of Criminal Offenders\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"The Treatment and Rehabilitation of Offenders\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"THE TREATMENT OF PRISONERS\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Transitions to Better Lives\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Working With Offenders\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Captive Audience\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"EDUCATION WITHIN PRISON WALLS\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"IN CORRECTIONS\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Criminal Conduct & Substance Abuse Treatment for Women in Correctional Settings\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"ABOLITIONISM TOWARDS A NON-REPRESSIVE APPROACH\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"PENAL REFORM\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"Suggestions for the Repression of Crime\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"DOING LESS TIME\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"PRISON REFORM\", \"complete\": true, \"confidence\": \"high\"},\n        {\"title\": \"STATE OF PRISONS AND CHILD-SAVING INSTITUTIONS\", \"complete\": true, \"confidence\": \"high\"}\n      ],\n      \"limitations\": \"部分书脊文字模糊或被遮挡，无法完全辨认\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2677,
+    "total_tokens": 3757,
+    "completion_tokens": 1080,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

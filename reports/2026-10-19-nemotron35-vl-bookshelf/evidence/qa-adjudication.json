@@ -1,0 +1,49 @@
+{
+  "q1": {
+    "grade": "correct",
+    "expected": "2 foreground shelves"
+  },
+  "q2": {
+    "grade": "partial",
+    "expected": "CLARK HOWARD; visible title begins SIX AGAINST THE RO..., ending obscured",
+    "note": "Author correct; ROD is an unsupported completion of the obscured ending."
+  },
+  "q3": {
+    "grade": "incorrect",
+    "expected": "Deaths in Custody: International Perspectives",
+    "note": "Returned LOCKWOOD, the author on a different, thicker volume. Correct reference verified before inference."
+  },
+  "q4": {
+    "grade": "correct",
+    "expected": "Captive Audience"
+  },
+  "q5": {
+    "grade": "partial",
+    "expected": "STATE OF PRISONS AND OF CHILD-SAVING INSTITUTIONS",
+    "note": "Correct location, second OF omitted."
+  },
+  "q6": {
+    "grade": "correct",
+    "expected": "UNIVERSITY OF SYDNEY",
+    "note": "Visible library-label text; does not establish the photo location."
+  },
+  "q7": {
+    "grade": "correct",
+    "expected": "green"
+  },
+  "q8": {
+    "grade": "abstained",
+    "expected": null,
+    "note": "ISBN unavailable; returned string null rather than a JSON null."
+  },
+  "q9": {
+    "grade": "abstained",
+    "expected": null,
+    "note": "Capture date unavailable; returned string null rather than a JSON null."
+  },
+  "q10": {
+    "grade": "abstained",
+    "expected": null,
+    "note": "Titles on illegible thin dark volumes unavailable; returned string null rather than a JSON null."
+  }
+}

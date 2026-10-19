@@ -1,0 +1,32 @@
+{
+  "object": "chat.completion",
+  "model": "nemotron-3.5-super-vl",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"q1\": {\n    \"answer\": \"2\",\n    \"evidence\": \"画面主体为前景书架，可见上下两层放书，后方书架不计。\"\n  },\n  \"q2\": {\n    \"answer\": \"书名：SIX AGAINST THE ROD，作者：CLARK HOWARD\",\n    \"evidence\": \"上层书架中央偏右，黑色书脊，特别大的黄色竖排字体，可读出书名和作者。\"\n  },\n  \"q3\": {\n    \"answer\": \"LOCKWOOD\",\n    \"evidence\": \"上层书架中间，Fear or Favour 左侧紧挨的一本，书脊上方可见 LOCKWOOD。\"\n  },\n  \"q4\": {\n    \"answer\": \"Captive Audience\",\n    \"evidence\": \"下层书架中间，红色 Working With Offenders 右边隔着一本很薄的红书后，黑色书脊上可读出 Captive Audience。\"\n  },\n  \"q5\": {\n    \"answer\": \"STATE OF PRISONS AND CHILD-SAVING INSTITUTIONS\",\n    \"evidence\": \"下层书架最右侧正对镜头的黑色大书，书脊上可读出该标题。\"\n  },\n  \"q6\": {\n    \"answer\": \"UNIVERSITY OF SYDNEY\",\n    \"evidence\": \"下层书架左侧多本馆藏标签上可见 University of Sydney 字样。\"\n  },\n  \"q7\": {\n    \"answer\": \"绿色\",\n    \"evidence\": \"下层书架靠右，Suggestions for the Repression of Crime 的书脊为绿色。\"\n  },\n  \"q8\": {\n    \"answer\": \"null\",\n    \"evidence\": \"照片中未显示 Fear or Favour 的 ISBN，无法读取。\"\n  },\n  \"q9\": {\n    \"answer\": \"null\",\n    \"evidence\": \"照片中没有拍摄日期信息。\"\n  },\n  \"q10\": {\n    \"answer\": \"null\",\n    \"evidence\": \"上层最左侧深色薄册书名不清晰，无法读取完整标题。\"\n  }\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2825,
+    "total_tokens": 3376,
+    "completion_tokens": 551,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

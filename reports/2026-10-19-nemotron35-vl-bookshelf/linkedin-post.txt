@@ -1,0 +1,18 @@
+Can a vision-language model turn a crowded bookshelf photo into a reliable book list?
+
+I tested NVIDIA Nemotron 3.5 Super VL (NVFP4) locally on DGX Spark GB10: one real photo, six serial requests, with thinking disabled.
+
+Across 28 eligible, manually reviewed title spans:
+• Target-text coverage: 21/28 with the full image → 27/28 across four crops.
+• Exact title-field matches: 20/28 → 21/28.
+
+Cropping recovered more text, but clean extraction barely improved. The model mixed authors into titles, merged neighboring books and missed a thin adjacent volume. It declined all three questions about information that was not visible, including an ISBN and the capture date.
+
+The practical takeaway: useful for candidate extraction, with each record still needing verification.
+
+Scope matters: this used the 1824×1368 chat-compressed image, not the original-resolution photo. The crop score combines four requests. These are selected-span results from one image, not a general OCR benchmark.
+
+Full report, exact prompts, model outputs, scoring and poster:
+https://github.com/wenqiwang1314-dotcom/DGX-spark-vllm/tree/main/reports/2026-10-19-nemotron35-vl-bookshelf
+
+#VisionLanguageModels #OCR #NVIDIA #DGXSpark #LLMEvaluation

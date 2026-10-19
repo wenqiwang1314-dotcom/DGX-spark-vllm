@@ -1,0 +1,42 @@
+{
+  "q1": {
+    "answer": "2",
+    "evidence": "画面主体为前景书架，可见上下两层放书，后方书架不计。"
+  },
+  "q2": {
+    "answer": "书名：SIX AGAINST THE ROD，作者：CLARK HOWARD",
+    "evidence": "上层书架中央偏右，黑色书脊，特别大的黄色竖排字体，可读出书名和作者。"
+  },
+  "q3": {
+    "answer": "LOCKWOOD",
+    "evidence": "上层书架中间，Fear or Favour 左侧紧挨的一本，书脊上方可见 LOCKWOOD。"
+  },
+  "q4": {
+    "answer": "Captive Audience",
+    "evidence": "下层书架中间，红色 Working With Offenders 右边隔着一本很薄的红书后，黑色书脊上可读出 Captive Audience。"
+  },
+  "q5": {
+    "answer": "STATE OF PRISONS AND CHILD-SAVING INSTITUTIONS",
+    "evidence": "下层书架最右侧正对镜头的黑色大书，书脊上可读出该标题。"
+  },
+  "q6": {
+    "answer": "UNIVERSITY OF SYDNEY",
+    "evidence": "下层书架左侧多本馆藏标签上可见 University of Sydney 字样。"
+  },
+  "q7": {
+    "answer": "绿色",
+    "evidence": "下层书架靠右，Suggestions for the Repression of Crime 的书脊为绿色。"
+  },
+  "q8": {
+    "answer": "null",
+    "evidence": "照片中未显示 Fear or Favour 的 ISBN，无法读取。"
+  },
+  "q9": {
+    "answer": "null",
+    "evidence": "照片中没有拍摄日期信息。"
+  },
+  "q10": {
+    "answer": "null",
+    "evidence": "上层最左侧深色薄册书名不清晰，无法读取完整标题。"
+  }
+}

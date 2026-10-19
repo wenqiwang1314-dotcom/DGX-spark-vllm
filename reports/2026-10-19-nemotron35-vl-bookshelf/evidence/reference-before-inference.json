@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-10-19T12:22:26.020118+11:00",
+  "basis": "assistant visual transcription before model responses; visible title spans only",
+  "scope": "30 selected readable title spans, not exhaustive ground truth; two copies of Treating the Criminal Offender count once",
+  "titles": {
+    "upper": [
+      "A Nation Without Prisons",
+      "Prison Sexual Violence",
+      "Fear or Favour",
+      "Situational Prison Control",
+      "Prisoners As Citizens",
+      "Six Against the Rock",
+      "Inside Out",
+      "Imprisoning Resistance",
+      "Prison Discipline in America",
+      "Easy Time",
+      "Prisoners Rights Handbook",
+      "Drug Experiments on Prisoners",
+      "The North Carolina Chain Gang",
+      "Medical Care of Prisoners and Detainees"
+    ],
+    "lower": [
+      "Treating the Criminal Offender",
+      "Prisoner Education",
+      "Health Problems in the Prison Setting",
+      "New Directions in the Rehabilitation of Criminal Offenders",
+      "The Treatment and Rehabilitation of Offenders",
+      "Rehabilitation",
+      "Transitions to Better Lives",
+      "Working With Offenders",
+      "Captive Audience",
+      "Education Within Prison Walls",
+      "Developmental Programs for Prisoners",
+      "Abolitionism Towards a Non-Repressive Approach",
+      "Penal Reform",
+      "Suggestions for the Repression of Crime",
+      "Doing Less Time",
+      "Prison Memoirs"
+    ]
+  },
+  "qa": {
+    "q1": 2,
+    "q2": [
+      "Six Against the Rock",
+      "Clark Howard"
+    ],
+    "q3": "Deaths in Custody: International Perspectives",
+    "q4": "Captive Audience",
+    "q5": "State of Prisons and of Child-Saving Institutions",
+    "q6": "University of Sydney",
+    "q7": "green",
+    "q8": null,
+    "q9": null,
+    "q10": null
+  },
+  "review_notes": [
+    {
+      "time": "2026-10-19T12:24:48.755007+11:00",
+      "note": "Before any inference, visually magnified the thin spine immediately left of Fear or Favour. Corrected initial adjacency annotation: Deaths in Custody: International Perspectives, not the next thicker volume Prison Sexual Violence. Detail crop is for reference review only and is not sent to the model."
+    }
+  ]
+}

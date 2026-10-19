@@ -1,0 +1,62 @@
+[
+  {
+    "name": "upper_left",
+    "box_xyxy": [
+      80,
+      0,
+      940,
+      690
+    ],
+    "size": [
+      860,
+      690
+    ],
+    "sha256": "04a25914e422f52d380797be53a70b2eaccef4cd9306fc8188259530f0320c8b",
+    "processing": "lossless pixel crop, no resize, no rotation"
+  },
+  {
+    "name": "upper_right",
+    "box_xyxy": [
+      820,
+      0,
+      1750,
+      690
+    ],
+    "size": [
+      930,
+      690
+    ],
+    "sha256": "eccb127e29e876b81257b630c06b5ba7dab202dbe72e93c0bcc9f3505dee0488",
+    "processing": "lossless pixel crop, no resize, no rotation"
+  },
+  {
+    "name": "lower_left",
+    "box_xyxy": [
+      140,
+      720,
+      960,
+      1368
+    ],
+    "size": [
+      820,
+      648
+    ],
+    "sha256": "b07f0a047d1cdd1c07e3179644ffb0740b6a0ad414041cd54df13111501c1ae2",
+    "processing": "lossless pixel crop, no resize, no rotation"
+  },
+  {
+    "name": "lower_right",
+    "box_xyxy": [
+      810,
+      720,
+      1640,
+      1368
+    ],
+    "size": [
+      830,
+      648
+    ],
+    "sha256": "54d34a1ef4a9f0483e9c316460dcd7898a276f102248dde51cbdf688451ca391",
+    "processing": "lossless pixel crop, no resize, no rotation"
+  }
+]

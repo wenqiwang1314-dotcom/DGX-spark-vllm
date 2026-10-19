@@ -1,0 +1,28 @@
+{
+  "model": "nemotron-3.5-super-vl",
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "assets/lower_right.png"
+          }
+        },
+        {
+          "type": "text",
+          "text": "只根据图片中实际可辨认的字形作答，不使用书籍常识补全遮挡或模糊的词。\n识别书脊上的英文书名，保留英文原文，不翻译；按画面中的书架层分组，各组从左到右排列。\n尽量覆盖所有可读书名；局部可读的只抄可读部分，complete=false。看不清的不要编造。\n忽略作者、出版社、分类号，除非它们是书名的一部分。\n只输出 JSON 对象：{\"scene\":\"一句中文场景描述\", \"shelves\":[{\"position\":\"upper/lower/single\", \"books\":[{\"title\":\"实际读出的文字\", \"complete\":true, \"confidence\":\"high/medium/low\"}]}], \"limitations\":\"中文简述看不清的部分\"}。"
+        }
+      ]
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 4000,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "response_format": {
+    "type": "json_object"
+  }
+}

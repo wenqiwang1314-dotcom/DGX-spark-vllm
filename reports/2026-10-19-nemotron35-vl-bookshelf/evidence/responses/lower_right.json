@@ -1,0 +1,32 @@
+{
+  "object": "chat.completion",
+  "model": "nemotron-3.5-super-vl",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"scene\":\"图书馆书架上排列的多本英文书籍书脊特写\", \"shelves\": [{\"position\": \"single\", \"books\": [{\"title\": \"REHABILITATION TONY WARP & SHADD MARINA\", \"complete\": false, \"confidence\": \"medium\"}, {\"title\": \"Transitions to Better Lives\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"Working With Offenders\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"Captive Audience\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"MEDICAL AND HEALTH CARE IN JAILS PRISONS AND OTHER CORRECTIONAL FACILITIES\", \"complete\": false, \"confidence\": \"medium\"}, {\"title\": \"EDUCATION WITHIN PRISON WALLS\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"DEVELOPMENTAL PROGRAMS FOR PRISONERS\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"INCORRECTIONS\", \"complete\": false, \"confidence\": \"medium\"}, {\"title\": \"Criminal Conduct & Substance Abuse: Treatment for Women in Correctional Settings\", \"complete\": false, \"confidence\": \"medium\"}, {\"title\": \"ABOLITIONISM TOWARDS A NON-REPRESSIVE APPROACH\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"THE PRINCIPLE OF APPROACHMENT\", \"complete\": true, \"confidence\": \"medium\"}, {\"title\": \"PENAL REFORM MAX GRUNHUT\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"Suggestions for the Repression of Crime\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"DOING LESS TIME\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"Prison Reform\", \"complete\": true, \"confidence\": \"high\"}, {\"title\": \"STATE OF PRISONS AND OF CHILD-SAVING INSTITUTIONS\", \"complete\": true, \"confidence\": \"high\"}], \"limitations\": \"部分书脊文字因角度、遮挡或模糊导致无法完整辨认，如最左侧和最右侧部分书脊，以及中间几本较薄书籍的标题。\"}] }",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 772,
+    "total_tokens": 1330,
+    "completion_tokens": 558,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

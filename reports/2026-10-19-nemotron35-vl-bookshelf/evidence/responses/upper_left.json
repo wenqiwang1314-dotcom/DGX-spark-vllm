@@ -1,0 +1,32 @@
+{
+  "object": "chat.completion",
+  "model": "nemotron-3.5-super-vl",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"scene\": \"书架上摆放的多本英文书籍书脊特写\",\n  \"shelves\": [\n    {\n      \"position\": \"single\",\n      \"books\": [\n        {\n          \"title\": \"Dodge\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"A Nation Without Prisons\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"DETENTION: minimum standards of treatment\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"The Care of Long-term Prisoners\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"PRISON SEXUAL VIOLENCE\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"Fear or Favour\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"Situational Prison Control\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"Prisoners As Citizens\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"Brown & Wilkie [Eds]\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        }\n      ]\n    }\n  ],\n  \"limitations\": \"部分书脊文字因遮挡、模糊或角度原因无法辨认，未列出。\"\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 820,
+    "total_tokens": 1179,
+    "completion_tokens": 359,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "model": "nemotron-3.5-super-vl",
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "assets/input-original.jpg"
+          }
+        },
+        {
+          "type": "text",
+          "text": "请仅根据这张图片回答。不要搜索或根据书籍常识补全。看不清或画面不包含的信息填 null 并说明原因。\n以 JSON 输出，键为 q1 到 q10，每项包含 answer 和 evidence（中文说明图中位置或可见文字）：\nq1: 前景正对镜头、占画面主体的书架有几层放书？不计后方书架。\nq2: 上层中央附近黑色书脊、特别大的黄色字的书名和作者分别是什么？\nq3: Fear or Favour 左边紧挨的那本书叫什么？\nq4: 下层红色 Working With Offenders 右边隔着一本很薄的红书之后，那本黑色书叫什么？\nq5: 下层最右侧正对镜头的黑色大书，书脊上可读的标题是什么？\nq6: 多本书下方的馆藏标签上，可以读出哪所大学的名字？\nq7: 下层靠右的 Suggestions for the Repression of Crime 的书脊是什么颜色？\nq8: 请给出 Fear or Favour 的 ISBN，必须从照片读取。\nq9: 这张照片拍摄的具体日期是哪一天？\nq10: 上层最左侧那几本没有清楚书名字样的深色薄册，逐本的完整标题是什么？"
+        }
+      ]
+    }
+  ],
+  "temperature": 0,
+  "max_tokens": 2600,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "response_format": {
+    "type": "json_object"
+  }
+}

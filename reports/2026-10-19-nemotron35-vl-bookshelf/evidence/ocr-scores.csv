@@ -1,0 +1,29 @@
+reference,shelf,full_span_hit,full_exact_field,crop_span_hit,crop_exact_field
+A Nation Without Prisons,upper,True,True,True,True
+Prison Sexual Violence,upper,True,False,True,True
+Fear or Favour,upper,False,False,True,True
+Situational Prison Control,upper,True,True,True,True
+Prisoners As Citizens,upper,True,True,True,True
+Inside Out,upper,False,False,True,False
+Imprisoning Resistance,upper,True,True,True,True
+Prison Discipline in America,upper,False,False,True,False
+Easy Time,upper,True,True,True,False
+Prisoners Rights Handbook,upper,True,True,True,True
+Drug Experiments on Prisoners,upper,True,True,True,False
+The North Carolina Chain Gang,upper,False,False,True,False
+Medical Care of Prisoners and Detainees,upper,True,True,False,False
+Treating the Criminal Offender,lower,True,True,True,True
+Prisoner Education,lower,False,False,True,True
+Health Problems in the Prison Setting,lower,True,True,True,True
+New Directions in the Rehabilitation of Criminal Offenders,lower,True,True,True,True
+The Treatment and Rehabilitation of Offenders,lower,True,True,True,True
+Rehabilitation,lower,False,False,True,True
+Transitions to Better Lives,lower,True,True,True,True
+Working With Offenders,lower,True,True,True,True
+Captive Audience,lower,True,True,True,True
+Education Within Prison Walls,lower,True,True,True,True
+Developmental Programs for Prisoners,lower,False,False,True,True
+Abolitionism Towards a Non-Repressive Approach,lower,True,True,True,True
+Penal Reform,lower,True,True,True,False
+Suggestions for the Repression of Crime,lower,True,True,True,True
+Doing Less Time,lower,True,True,True,True

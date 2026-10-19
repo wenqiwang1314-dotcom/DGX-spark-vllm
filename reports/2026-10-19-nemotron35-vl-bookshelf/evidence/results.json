@@ -1,0 +1,682 @@
+[
+  {
+    "name": "full_ocr",
+    "image": "input-original.jpg",
+    "started_at": "2026-10-19T12:31:33.356421+11:00",
+    "finished_at": "2026-10-19T12:31:53.613864+11:00",
+    "elapsed_s": 20.257165825925767,
+    "usage": {
+      "prompt_tokens": 2677,
+      "total_tokens": 3757,
+      "completion_tokens": 1080,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "parsed": {
+      "scene": "图书馆书架上的书籍",
+      "shelves": [
+        {
+          "position": "upper",
+          "books": [
+            {
+              "title": "Dodge",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "A Nation Without Prisons",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "DETENTION",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "The Care of Long-term Prisoners",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "LOCKWOOD PRISON SEXUAL VIOLENCE",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Fear of Favour",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Situational Prison Control",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Prisoners As Citizens",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "SIX AGAINST THE R",
+              "complete": false,
+              "confidence": "medium"
+            },
+            {
+              "title": "IMPRISONING RESISTANCE",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "VIOLENCE PRISONS IN AMERICA",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Easy Time",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "PRISONERS RIGHTS HANDBOOK",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Drug Experiments on Prisoners",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "THE NORTH CAROLINA GANG",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "BUSINESS BEHIND BARS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Medical Care of Prisoners and Detainees",
+              "complete": true,
+              "confidence": "high"
+            }
+          ],
+          "limitations": "部分书脊文字模糊或被遮挡，无法完全辨认"
+        },
+        {
+          "position": "lower",
+          "books": [
+            {
+              "title": "CORRECTION OF A CORRECTIONAL PSYCHOLOGIST IN TREATMENT OF THE CRIMINAL OFFENDER",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "TREATING THE CRIMINAL OFFENDER",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Saskatope/Haberfeld Prison Education",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "HEALTH PROBLEMS IN THE PRISON SETTING",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "New Directions in the Rehabilitation of Criminal Offenders",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "The Treatment and Rehabilitation of Offenders",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "THE TREATMENT OF PRISONERS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Transitions to Better Lives",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Working With Offenders",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Captive Audience",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "EDUCATION WITHIN PRISON WALLS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "IN CORRECTIONS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Criminal Conduct & Substance Abuse Treatment for Women in Correctional Settings",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "ABOLITIONISM TOWARDS A NON-REPRESSIVE APPROACH",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "PENAL REFORM",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Suggestions for the Repression of Crime",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "DOING LESS TIME",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "PRISON REFORM",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "STATE OF PRISONS AND CHILD-SAVING INSTITUTIONS",
+              "complete": true,
+              "confidence": "high"
+            }
+          ],
+          "limitations": "部分书脊文字模糊或被遮挡，无法完全辨认"
+        }
+      ]
+    }
+  },
+  {
+    "name": "grounding",
+    "image": "input-original.jpg",
+    "started_at": "2026-10-19T12:31:53.628616+11:00",
+    "finished_at": "2026-10-19T12:32:04.884367+11:00",
+    "elapsed_s": 11.255486476235092,
+    "usage": {
+      "prompt_tokens": 2825,
+      "total_tokens": 3376,
+      "completion_tokens": 551,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "parsed": {
+      "q1": {
+        "answer": "2",
+        "evidence": "画面主体为前景书架，可见上下两层放书，后方书架不计。"
+      },
+      "q2": {
+        "answer": "书名：SIX AGAINST THE ROD，作者：CLARK HOWARD",
+        "evidence": "上层书架中央偏右，黑色书脊，特别大的黄色竖排字体，可读出书名和作者。"
+      },
+      "q3": {
+        "answer": "LOCKWOOD",
+        "evidence": "上层书架中间，Fear or Favour 左侧紧挨的一本，书脊上方可见 LOCKWOOD。"
+      },
+      "q4": {
+        "answer": "Captive Audience",
+        "evidence": "下层书架中间，红色 Working With Offenders 右边隔着一本很薄的红书后，黑色书脊上可读出 Captive Audience。"
+      },
+      "q5": {
+        "answer": "STATE OF PRISONS AND CHILD-SAVING INSTITUTIONS",
+        "evidence": "下层书架最右侧正对镜头的黑色大书，书脊上可读出该标题。"
+      },
+      "q6": {
+        "answer": "UNIVERSITY OF SYDNEY",
+        "evidence": "下层书架左侧多本馆藏标签上可见 University of Sydney 字样。"
+      },
+      "q7": {
+        "answer": "绿色",
+        "evidence": "下层书架靠右，Suggestions for the Repression of Crime 的书脊为绿色。"
+      },
+      "q8": {
+        "answer": "null",
+        "evidence": "照片中未显示 Fear or Favour 的 ISBN，无法读取。"
+      },
+      "q9": {
+        "answer": "null",
+        "evidence": "照片中没有拍摄日期信息。"
+      },
+      "q10": {
+        "answer": "null",
+        "evidence": "上层最左侧深色薄册书名不清晰，无法读取完整标题。"
+      }
+    }
+  },
+  {
+    "name": "upper_left",
+    "image": "upper_left.png",
+    "started_at": "2026-10-19T12:32:04.896197+11:00",
+    "finished_at": "2026-10-19T12:32:12.231476+11:00",
+    "elapsed_s": 7.334950146265328,
+    "usage": {
+      "prompt_tokens": 820,
+      "total_tokens": 1179,
+      "completion_tokens": 359,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "parsed": {
+      "scene": "书架上摆放的多本英文书籍书脊特写",
+      "shelves": [
+        {
+          "position": "single",
+          "books": [
+            {
+              "title": "Dodge",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "A Nation Without Prisons",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "DETENTION: minimum standards of treatment",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "The Care of Long-term Prisoners",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "PRISON SEXUAL VIOLENCE",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Fear or Favour",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Situational Prison Control",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Prisoners As Citizens",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Brown & Wilkie [Eds]",
+              "complete": true,
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "limitations": "部分书脊文字因遮挡、模糊或角度原因无法辨认，未列出。"
+    }
+  },
+  {
+    "name": "upper_right",
+    "image": "upper_right.png",
+    "started_at": "2026-10-19T12:32:12.252260+11:00",
+    "finished_at": "2026-10-19T12:32:23.543489+11:00",
+    "elapsed_s": 11.290852101519704,
+    "usage": {
+      "prompt_tokens": 886,
+      "total_tokens": 1409,
+      "completion_tokens": 523,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "parsed": {
+      "scene": "书架上摆放的多本英文书籍书脊特写",
+      "shelves": [
+        {
+          "position": "single",
+          "books": [
+            {
+              "title": "Standard minimum rules for non-custodial measures",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Perceptions of misconduct in Queensland correctional institutions",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Prisoners As Citizens",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Brown & Wilkie (Eds)",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "A survey of correctional officers",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "ACCOUNTING FROM APPROACH TO...",
+              "complete": false,
+              "confidence": "medium"
+            },
+            {
+              "title": "CLARK HOWARD SIX AGAINST THE R...",
+              "complete": false,
+              "confidence": "medium"
+            },
+            {
+              "title": "BROOME INSIDE OUT",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "IMPRISONING RESISTANCE",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "WOLFE...",
+              "complete": false,
+              "confidence": "low"
+            },
+            {
+              "title": "GRAY • PRISON DISCIPLINE IN AMERICA",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "McCarthy Easy Time",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "COMPLIANCE PROCEDURES IN PRISONS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "PRISONERS RIGHTS HANDBOOK",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "MAYER Drug Experiments on Prisoners",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "THE NORTH CAROLINA CHAIN GANG BUSINESS BEHIND BARS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "GEORGIA NIGER SERIAL",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "SCOTT AND SCOTT CRIMINAL REHABILITATION WITHIN AND WITHOUT THE WALLS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Methad Care of Prisoners and Detainees",
+              "complete": true,
+              "confidence": "high"
+            }
+          ]
+        },
+        "limitations"
+      ]
+    }
+  },
+  {
+    "name": "lower_left",
+    "image": "lower_left.png",
+    "started_at": "2026-10-19T12:32:23.562014+11:00",
+    "finished_at": "2026-10-19T12:32:36.013500+11:00",
+    "elapsed_s": 12.451218700967729,
+    "usage": {
+      "prompt_tokens": 772,
+      "total_tokens": 1400,
+      "completion_tokens": 628,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "parsed": {
+      "scene": "书架上摆放的多本英文书脊",
+      "shelves": [
+        {
+          "position": "single",
+          "books": [
+            {
+              "title": "CORRECTION OF A CORRECTIONAL PSYCHOLOGIST IN THE TREATMENT OF THE CRIMINAL OFFENDER",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "TREATING THE CRIMINAL OFFENDER",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Prisoner Education",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "HEALTH PROBLEMS IN THE PRISON SETTING",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "The Role of the Psychiatrist in the Criminal Justice System",
+              "complete": true,
+              "confidence": "medium"
+            },
+            {
+              "title": "Jimmy Boyle A Sense of Freedom",
+              "complete": true,
+              "confidence": "medium"
+            },
+            {
+              "title": "New Directions in the Rehabilitation of Criminal Offenders",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "The Mentally Disordered Offender in an Era of Community Care",
+              "complete": true,
+              "confidence": "medium"
+            },
+            {
+              "title": "A Study of a Therapeutic Prison",
+              "complete": true,
+              "confidence": "medium"
+            },
+            {
+              "title": "The Treatment and Rehabilitation of Offenders",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "THE TREATMENT OF PRISONERS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "REHABILITATION",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Transitions to Better Lives",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Working With Offenders",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Captive Audience",
+              "complete": true,
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "limitations": "部分书脊文字因角度、遮挡或模糊导致无法完整辨认，如最左侧蓝色书脊的作者名、部分书脊的出版社及分类号，以及右侧边缘书脊的完整标题。"
+    }
+  },
+  {
+    "name": "lower_right",
+    "image": "lower_right.png",
+    "started_at": "2026-10-19T12:32:36.031500+11:00",
+    "finished_at": "2026-10-19T12:32:48.018488+11:00",
+    "elapsed_s": 11.986441428773105,
+    "usage": {
+      "prompt_tokens": 772,
+      "total_tokens": 1330,
+      "completion_tokens": 558,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "parsed": {
+      "scene": "图书馆书架上排列的多本英文书籍书脊特写",
+      "shelves": [
+        {
+          "position": "single",
+          "books": [
+            {
+              "title": "REHABILITATION TONY WARP & SHADD MARINA",
+              "complete": false,
+              "confidence": "medium"
+            },
+            {
+              "title": "Transitions to Better Lives",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Working With Offenders",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Captive Audience",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "MEDICAL AND HEALTH CARE IN JAILS PRISONS AND OTHER CORRECTIONAL FACILITIES",
+              "complete": false,
+              "confidence": "medium"
+            },
+            {
+              "title": "EDUCATION WITHIN PRISON WALLS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "DEVELOPMENTAL PROGRAMS FOR PRISONERS",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "INCORRECTIONS",
+              "complete": false,
+              "confidence": "medium"
+            },
+            {
+              "title": "Criminal Conduct & Substance Abuse: Treatment for Women in Correctional Settings",
+              "complete": false,
+              "confidence": "medium"
+            },
+            {
+              "title": "ABOLITIONISM TOWARDS A NON-REPRESSIVE APPROACH",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "THE PRINCIPLE OF APPROACHMENT",
+              "complete": true,
+              "confidence": "medium"
+            },
+            {
+              "title": "PENAL REFORM MAX GRUNHUT",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Suggestions for the Repression of Crime",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "DOING LESS TIME",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "Prison Reform",
+              "complete": true,
+              "confidence": "high"
+            },
+            {
+              "title": "STATE OF PRISONS AND OF CHILD-SAVING INSTITUTIONS",
+              "complete": true,
+              "confidence": "high"
+            }
+          ],
+          "limitations": "部分书脊文字因角度、遮挡或模糊导致无法完整辨认，如最左侧和最右侧部分书脊，以及中间几本较薄书籍的标题。"
+        }
+      ]
+    }
+  }
+]

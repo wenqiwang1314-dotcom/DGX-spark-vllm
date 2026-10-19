@@ -1,0 +1,778 @@
+{
+  "method": "Case-insensitive alphanumeric token comparison; punctuation and hyphens normalized. span_hit requires full reference span contiguous in a title field; exact_field requires equal normalized title text. No fuzzy matching. Four crop outputs combined as a union. Reference spans are not necessarily full bibliographic titles. For the one-word title Rehabilitation, occurrences inside other book titles are excluded; its own field must start with Rehabilitation.",
+  "excluded_after_visual_review": {
+    "Six Against the Rock": "The ending is covered by a library label; the full title is not visually verifiable. Excluded rather than completed from book knowledge.",
+    "Prison Memoirs": "Initial human reference transcription was wrong; the visible spine reads PRISON REFORM. Excluded without adding a post-hoc correct hit."
+  },
+  "denominator": 28,
+  "scores": {
+    "full": {
+      "span_hit": 21,
+      "exact_field": 20
+    },
+    "crops": {
+      "span_hit": 27,
+      "exact_field": 21
+    }
+  },
+  "rows": [
+    {
+      "reference": "A Nation Without Prisons",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "A Nation Without Prisons",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "upper_left",
+            "title": "A Nation Without Prisons",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Prison Sexual Violence",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": false,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "LOCKWOOD PRISON SEXUAL VIOLENCE",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "upper_left",
+            "title": "PRISON SEXUAL VIOLENCE",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Fear or Favour",
+      "shelf": "upper",
+      "full": {
+        "span_hit": false,
+        "exact_field": false,
+        "matches": []
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "upper_left",
+            "title": "Fear or Favour",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Situational Prison Control",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Situational Prison Control",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "upper_left",
+            "title": "Situational Prison Control",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Prisoners As Citizens",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Prisoners As Citizens",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "upper_left",
+            "title": "Prisoners As Citizens",
+            "complete": true,
+            "confidence": "high"
+          },
+          {
+            "probe": "upper_right",
+            "title": "Prisoners As Citizens",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Inside Out",
+      "shelf": "upper",
+      "full": {
+        "span_hit": false,
+        "exact_field": false,
+        "matches": []
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": false,
+        "matches": [
+          {
+            "probe": "upper_right",
+            "title": "BROOME INSIDE OUT",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Imprisoning Resistance",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "IMPRISONING RESISTANCE",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "upper_right",
+            "title": "IMPRISONING RESISTANCE",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Prison Discipline in America",
+      "shelf": "upper",
+      "full": {
+        "span_hit": false,
+        "exact_field": false,
+        "matches": []
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": false,
+        "matches": [
+          {
+            "probe": "upper_right",
+            "title": "GRAY • PRISON DISCIPLINE IN AMERICA",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Easy Time",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Easy Time",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": false,
+        "matches": [
+          {
+            "probe": "upper_right",
+            "title": "McCarthy Easy Time",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Prisoners Rights Handbook",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "PRISONERS RIGHTS HANDBOOK",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "upper_right",
+            "title": "PRISONERS RIGHTS HANDBOOK",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Drug Experiments on Prisoners",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Drug Experiments on Prisoners",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": false,
+        "matches": [
+          {
+            "probe": "upper_right",
+            "title": "MAYER Drug Experiments on Prisoners",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "The North Carolina Chain Gang",
+      "shelf": "upper",
+      "full": {
+        "span_hit": false,
+        "exact_field": false,
+        "matches": []
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": false,
+        "matches": [
+          {
+            "probe": "upper_right",
+            "title": "THE NORTH CAROLINA CHAIN GANG BUSINESS BEHIND BARS",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Medical Care of Prisoners and Detainees",
+      "shelf": "upper",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Medical Care of Prisoners and Detainees",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": false,
+        "exact_field": false,
+        "matches": []
+      }
+    },
+    {
+      "reference": "Treating the Criminal Offender",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "TREATING THE CRIMINAL OFFENDER",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "TREATING THE CRIMINAL OFFENDER",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Prisoner Education",
+      "shelf": "lower",
+      "full": {
+        "span_hit": false,
+        "exact_field": false,
+        "matches": []
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "Prisoner Education",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Health Problems in the Prison Setting",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "HEALTH PROBLEMS IN THE PRISON SETTING",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "HEALTH PROBLEMS IN THE PRISON SETTING",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "New Directions in the Rehabilitation of Criminal Offenders",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "New Directions in the Rehabilitation of Criminal Offenders",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "New Directions in the Rehabilitation of Criminal Offenders",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "The Treatment and Rehabilitation of Offenders",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "The Treatment and Rehabilitation of Offenders",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "The Treatment and Rehabilitation of Offenders",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Rehabilitation",
+      "shelf": "lower",
+      "full": {
+        "span_hit": false,
+        "exact_field": false,
+        "matches": []
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "REHABILITATION",
+            "complete": true,
+            "confidence": "high"
+          },
+          {
+            "probe": "lower_right",
+            "title": "REHABILITATION TONY WARP & SHADD MARINA",
+            "complete": false,
+            "confidence": "medium"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Transitions to Better Lives",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Transitions to Better Lives",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "Transitions to Better Lives",
+            "complete": true,
+            "confidence": "high"
+          },
+          {
+            "probe": "lower_right",
+            "title": "Transitions to Better Lives",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Working With Offenders",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Working With Offenders",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "Working With Offenders",
+            "complete": true,
+            "confidence": "high"
+          },
+          {
+            "probe": "lower_right",
+            "title": "Working With Offenders",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Captive Audience",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Captive Audience",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_left",
+            "title": "Captive Audience",
+            "complete": true,
+            "confidence": "medium"
+          },
+          {
+            "probe": "lower_right",
+            "title": "Captive Audience",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Education Within Prison Walls",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "EDUCATION WITHIN PRISON WALLS",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_right",
+            "title": "EDUCATION WITHIN PRISON WALLS",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Developmental Programs for Prisoners",
+      "shelf": "lower",
+      "full": {
+        "span_hit": false,
+        "exact_field": false,
+        "matches": []
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_right",
+            "title": "DEVELOPMENTAL PROGRAMS FOR PRISONERS",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Abolitionism Towards a Non-Repressive Approach",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "ABOLITIONISM TOWARDS A NON-REPRESSIVE APPROACH",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_right",
+            "title": "ABOLITIONISM TOWARDS A NON-REPRESSIVE APPROACH",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Penal Reform",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "PENAL REFORM",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": false,
+        "matches": [
+          {
+            "probe": "lower_right",
+            "title": "PENAL REFORM MAX GRUNHUT",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Suggestions for the Repression of Crime",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "Suggestions for the Repression of Crime",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_right",
+            "title": "Suggestions for the Repression of Crime",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "Doing Less Time",
+      "shelf": "lower",
+      "full": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "full_ocr",
+            "title": "DOING LESS TIME",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      },
+      "crops": {
+        "span_hit": true,
+        "exact_field": true,
+        "matches": [
+          {
+            "probe": "lower_right",
+            "title": "DOING LESS TIME",
+            "complete": true,
+            "confidence": "high"
+          }
+        ]
+      }
+    }
+  ]
+}

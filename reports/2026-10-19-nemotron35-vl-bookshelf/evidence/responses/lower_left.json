@@ -1,0 +1,32 @@
+{
+  "object": "chat.completion",
+  "model": "nemotron-3.5-super-vl",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"scene\": \"书架上摆放的多本英文书脊\",\n  \"shelves\": [\n    {\n      \"position\": \"single\",\n      \"books\": [\n        {\n          \"title\": \"CORRECTION OF A CORRECTIONAL PSYCHOLOGIST IN THE TREATMENT OF THE CRIMINAL OFFENDER\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"TREATING THE CRIMINAL OFFENDER\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"Prisoner Education\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"HEALTH PROBLEMS IN THE PRISON SETTING\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"The Role of the Psychiatrist in the Criminal Justice System\",\n          \"complete\": true,\n          \"confidence\": \"medium\"\n        },\n        {\n          \"title\": \"Jimmy Boyle A Sense of Freedom\",\n          \"complete\": true,\n          \"confidence\": \"medium\"\n        },\n        {\n          \"title\": \"New Directions in the Rehabilitation of Criminal Offenders\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"The Mentally Disordered Offender in an Era of Community Care\",\n          \"complete\": true,\n          \"confidence\": \"medium\"\n        },\n        {\n          \"title\": \"A Study of a Therapeutic Prison\",\n          \"complete\": true,\n          \"confidence\": \"medium\"\n        },\n        {\n          \"title\": \"The Treatment and Rehabilitation of Offenders\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"THE TREATMENT OF PRISONERS\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"REHABILITATION\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"Transitions to Better Lives\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"Working With Offenders\",\n          \"complete\": true,\n          \"confidence\": \"high\"\n        },\n        {\n          \"title\": \"Captive Audience\",\n          \"complete\": true,\n          \"confidence\": \"medium\"\n        }\n      ]\n    }\n  ],\n  \"limitations\": \"部分书脊文字因角度、遮挡或模糊导致无法完整辨认，如最左侧蓝色书脊的作者名、部分书脊的出版社及分类号，以及右侧边缘书脊的完整标题。\"\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 772,
+    "total_tokens": 1400,
+    "completion_tokens": 628,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

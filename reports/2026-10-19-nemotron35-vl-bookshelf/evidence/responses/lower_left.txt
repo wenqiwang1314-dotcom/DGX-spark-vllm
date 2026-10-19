@@ -1,0 +1,86 @@
+{
+  "scene": "书架上摆放的多本英文书脊",
+  "shelves": [
+    {
+      "position": "single",
+      "books": [
+        {
+          "title": "CORRECTION OF A CORRECTIONAL PSYCHOLOGIST IN THE TREATMENT OF THE CRIMINAL OFFENDER",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "TREATING THE CRIMINAL OFFENDER",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "Prisoner Education",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "HEALTH PROBLEMS IN THE PRISON SETTING",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "The Role of the Psychiatrist in the Criminal Justice System",
+          "complete": true,
+          "confidence": "medium"
+        },
+        {
+          "title": "Jimmy Boyle A Sense of Freedom",
+          "complete": true,
+          "confidence": "medium"
+        },
+        {
+          "title": "New Directions in the Rehabilitation of Criminal Offenders",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "The Mentally Disordered Offender in an Era of Community Care",
+          "complete": true,
+          "confidence": "medium"
+        },
+        {
+          "title": "A Study of a Therapeutic Prison",
+          "complete": true,
+          "confidence": "medium"
+        },
+        {
+          "title": "The Treatment and Rehabilitation of Offenders",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "THE TREATMENT OF PRISONERS",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "REHABILITATION",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "Transitions to Better Lives",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "Working With Offenders",
+          "complete": true,
+          "confidence": "high"
+        },
+        {
+          "title": "Captive Audience",
+          "complete": true,
+          "confidence": "medium"
+        }
+      ]
+    }
+  ],
+  "limitations": "部分书脊文字因角度、遮挡或模糊导致无法完整辨认，如最左侧蓝色书脊的作者名、部分书脊的出版社及分类号，以及右侧边缘书脊的完整标题。"
+}
